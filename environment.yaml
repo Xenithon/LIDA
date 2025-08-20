@@ -1,0 +1,14 @@
+name: LIDA
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - lightning
+  - transformers
+  - diffusers
+  - tqdm
+  - pillow
+  - matplotlib
